@@ -46,7 +46,7 @@ master_doc = 'index'
 project = 'On Complexity'
 key_words = 'complexity, python, algorithms'
 course_description = 'This text introduces the field of complexity science which uses computation to explore the physical and social sciences. It employs graphs, cellular automata, and agent-based models to study interdiciplinary applications in physics, biology, and economics.'
-copyright = '2020 Jan Pearce'
+copyright = '2026 Jan Pearce'
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
@@ -127,7 +127,7 @@ html_theme = 'sphinx_bootstrap'
 #html_theme_options = {'nosidebar': 'true'}
 html_theme_options = {
     # Navigation bar title. (Default: ``project`` value)
-    'navbar_title': "Problem Solving with Algorithms and Data Structures",
+    'navbar_title': "On Complexity",
 
     # Tab name for entire site. (Default: "Site")
     'navbar_site_name': "Chapters",

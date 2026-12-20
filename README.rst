@@ -2,7 +2,7 @@ On Complexity
 =============
 
 This book is an interactive version of Allen B. Downey's `Think Complexity <https://greenteapress.com/wp/think-complexity-2e>`_
-on complexity Science. We are very grateful to Allen B. Downey for his work in writing
+on Complexity Science. We are very grateful to Allen B. Downey for his work in writing
 `Think Complexity <https://greenteapress.com/wp/think-complexity-2e>`_
 and for releasing it under the
 `Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0) <http://creativecommons.org/licenses/by-nc-sa/4.0>`_

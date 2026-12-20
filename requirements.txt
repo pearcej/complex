@@ -1,2 +1,2 @@
-runestone>=3.0.0b5
-SQLAlchemy>=1.0.8
+# This file was automatically generated with PreTeXt 2.59.0.
+pretext == 2.59.0
